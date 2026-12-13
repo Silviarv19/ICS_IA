@@ -1,0 +1,3 @@
+/* Esta única línea activa Tailwind: un sistema de estilos que nos deja
+   poner clases cortas como "text-3xl" o "bg-white" directamente en el HTML. */
+@import "tailwindcss";
